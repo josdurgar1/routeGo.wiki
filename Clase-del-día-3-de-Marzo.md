@@ -1,0 +1,39 @@
+Feedback general
+- Correo electronico en las fotografías de los componentes ( los de la universidad serian muy aconsejables ).
+- Plan de contingencia.
+- Casos optimistas, reales y pesimistas.
+- ¿Cuantos usuarios hacen falta para que la aplicación sea rentable?
+- Estudio inversión inicial.
+- SWOT solo con imágenes o una única palabra.
+- En las planificaciones (sprint) hay que tener en cuanta en que podemos fallar para hacerlo al principio.
+- Responsable de las tareas de cada sprint.
+- Impuestos de montar una empresa, IRPF, gastos de constitución.
+- Logo.
+- Product owner, especificar quien es el experto en el producto.
+- La aplicación Trello para las tareas le gusta al profesor.
+- Un starter mucho más llamativo.
+- Corto, medio y largo plazo hasta donde vamos a llegar (ejemplo 1 año, 1 mes,...)
+- Metodología, la forma de los puntos, medir la complejidad con los puntos.
+- TvTroper.
+- Apuntarse en EV y subir la presentación antes del día 9.
+
+Feedback de nuestro proyecto
+- Cambiar el color del numero de pagina a mas claro.
+- Explicar mejor como vamos a ganar dinero.
+- Una vez hecha la ruta que nosotros obtengamos un beneficio por dicha ruta.
+- Que no tengamos restricciones en cuanto a las actividades que se oferta.
+- Uniformidad en las fotografías de los roles, quitar la foto de la orla.
+- Apoyo visual en la foto de las ganancias.
+- Apoyo visual de los datos en los sprint.
+- Historia mas especifica, con un ejemplo real de una persona (John).
+- Lo primero de todo la historia antes que todo, incluso antes de los roles.
+- La historia sirve como starter.
+- Canales de distribución.
+- Tripomatic, route4me.
+- Enfocarlo para que sea mas automático, que sea echo por personas, por eventos que conoce la gente, donde comprar el bonobus de 3 días, lo que hay alrededor de tu hotel, guía practica de cosas que puedes hacer.
+- Que en cada ciudad tengamos una serie de personas que introduzcan los datos.
+- Modelo de negocio, sponsor y personas que introduzcan los datos.
+- Subíndices quitar en bussiness plan, que se ponga como titulo en cada una de las transparencias.
+- SWOT muy visual, muy bien.
+- Muy bien la organización, con el árbol.
+- Ciceron.
