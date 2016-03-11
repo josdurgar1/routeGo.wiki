@@ -1,0 +1,55 @@
+Feedback general:
+
+- Ensayar la presentación ante los miembros del grupo y ser críticos con el portavoz.
+- Comentar el problema y la solución.
+- Decir sobre que vamos hablar en las reuniones con los product owner, que se le va a preguntar.
+- Impuestos, cuota patronal.
+- ¿De donde obtenemos el dinero inicial?
+- Casos optimista, pesimista y real.
+- Plan de negocio lo definiremos al final de la asignatura.
+- Estado actual detallado de como llevamos el sprint, las tareas del sprint.
+- Como si le presentáramos el estado actual del proyecto a nuestro jefe.
+- Medición del esfuerzo de los integrantes del grupo.
+- Cuidado con las imágenes que se ponen, no connotaciones negativas.
+- Un starter tiene que estar bien trabajado, basarnos como ejemplo en la publicidad.
+- Team building.
+- En el SWOT hay que tener en cuenta el proyecto y los integrantes del grupo.
+- En los costes poner temporalidad, y cualquier desviación en las tareas estimar el coste.
+- Estimar los usuarios de la aplicación.
+- Esta bien poner las lecciones aprendidas en las presentaciones pero de nuestro proyecto.
+- Tiene que quedar claro si hay desviación o no y si la hay cuanto supone el coste, quien hace cada tarea y como la lleva.
+- En las presentaciones esta muy bien utilizar el color de las letras de nuestro logo.
+- Se pueden poner vídeos con imágenes, presentaciones o algo actuado, como starter, no hace falta que sea presencial.
+- Las fotos han de ser todas iguales, en claridad y color.
+- Ver presentaciones oficiales que ya hay echas por Internet.
+- Estimar el esfuerzo, como medir el esfuerzo de los integrantes.
+- Características fundamentales de la aplicación.
+- Es buena idea hacer encuestas.
+
+Feedback de nuestro proyecto:
+
+- Modificar los números de pagina 6 y 20.
+- Modificar la foto de la playa pensando en ir a Sevilla.
+- Gestor de conocimiento, ¿quien lo hace mientras se expone?
+- Mas peso a como estamos trabajando, desviaciones, como llevamos el trabajo, en que punto estamos ahora mismo, lo que estaba planificado ¿se ha cumplido o no?
+- Especificar como llevamos el proyecto.
+- ¿Qué tipo de metodología utilizamos? Ágil, scrum...
+- Problema a la hora de asignar tareas, si los hemos tenido o no.
+- Aspectos importantes del seguimiento.
+- Presentación del seguimiento del proyecto.
+- Mejorar la idea.
+- Dejar claro el conflicto, Steve no encuentra nada, entonces se presenta el conflicto y solución.
+- Reducir la parte de negocio.
+- No hacer afirmaciones gratuitas (aceleraremos, hacerlo mucho mejor..).
+- Dirigirnos hacia un informa de seguimiento, como avanza el proyecto.
+- Como largo plazo seria realizarlo para el resto de España.
+- En la diapositiva 17, organizar a los competidores.
+- Tiempo en los costes (anual, mensual,..).
+- ¿ Tres personas en los costes porque es necesario?
+- Plan de contingencia, la primera opción es costosa, acelerar lo de comprar tickets.
+- ¿Qué queremos tener al final de la asignatura?
+- ¿Qué vamos a tener al final de cada sprint?
+- Problemas que hemos tenido durante el seguimiento (Lecciones aprendidas).
+- Modelo de negocio "se puede quitar".
+- Desviaciones y el coste que estas implican.
+- ¿Qué motivación tiene y que problema va a resolver?
